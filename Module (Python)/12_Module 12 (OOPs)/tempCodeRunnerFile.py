@@ -1,1 +1,0 @@
-print(f"Deparment of Student1 and Student2 is changeds to {s1.deprt, s2.deprt}")
