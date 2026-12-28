@@ -6,7 +6,7 @@ class Students:
     this class manage the students info
     """
     def study(self, hrs): # this is instance method, where hrs is the argument 
-        print(f"The students has studied {hrs}")
+        print(f"The students has studied {hrs}hrs")
 
     def sports(self,sport): # here sport is the argument in the instance method
         print(f"Student play the {sport}")
