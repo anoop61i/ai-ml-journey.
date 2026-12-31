@@ -1,0 +1,28 @@
+from pathlib import Path
+
+content = """2026-12-01 08:15:22 ERROR DatabaseError - Database connection failed. Contact admin@techcorp.com
+2026-12-01 08:17:09 WARNING MemoryWarning - Memory usage is above 80%. Contact ops@techcorp.com
+2026-12-01 08:20:41 ERROR FileNotFoundError - Config file missing. Contact support@techcorp.com
+2026-12-01 08:25:13 INFO Startup - Application started successfully. Contact dev@techcorp.com
+2026-12-01 08:31:55 ERROR AuthenticationError - Login failed for user test@example.com
+2026-12-01 08:45:02 ERROR DatabaseError - Query execution timed out. Contact dbadmin@techcorp.com
+2026-12-02 09:02:18 WARNING DiskSpaceWarning - Disk space is running low. Contact ops@techcorp.com
+2026-12-02 09:10:33 ERROR NetworkError - Could not reach the payment service. Contact help@shopdemo.com
+2026-12-02 09:18:47 INFO Backup - Daily backup completed. Contact backup@techcorp.com
+2026-12-02 09:27:05 ERROR AuthenticationError - Invalid password for user alex@example.com
+2026-12-02 10:05:29 ERROR PermissionError - Access denied to reports folder. Contact security@techcorp.com
+2026-12-02 10:22:14 WARNING MemoryWarning - Memory usage reached 90%. Contact ops@techcorp.com
+2026-12-03 11:03:50 ERROR DatabaseError - Database server is unavailable. Contact dbadmin@techcorp.com
+2026-12-03 11:15:36 ERROR FileNotFoundError - Requested image file does not exist. Contact media@shopdemo.com
+2026-12-03 11:42:08 INFO Update - Application update completed. Contact dev@techcorp.com
+2026-12-03 12:01:19 ERROR NetworkError - API request failed after retry. Contact api@techcorp.com
+2026-12-04 13:14:27 WARNING DiskSpaceWarning - Storage capacity is almost full. Contact ops@techcorp.com
+2026-12-04 13:35:44 ERROR PermissionError - User cannot access admin settings. Contact security@techcorp.com
+2026-12-04 14:09:11 ERROR AuthenticationError - Session validation failed for user sam@example.com
+2026-12-04 14:30:58 ERROR DatabaseError - Failed to save customer record. Contact dbadmin@techcorp.com
+"""
+
+path = Path("/mnt/data/app.log")
+path.write_text(content, encoding="utf-8")
+print(f"Created: {path}")
+print(f"Log entries: {len(content.strip().splitlines())}")
